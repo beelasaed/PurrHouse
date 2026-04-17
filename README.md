@@ -42,8 +42,8 @@ This project demonstrates practical use of **Object-Oriented Programming (OOP)**
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/beelasaed/PurrHouse
+cd PurrHouse
 ````
 
 ### 2. Install C++ compiler (if not installed)
